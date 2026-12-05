@@ -239,7 +239,7 @@ Cronograma de actividades realizadas entre **mayo y noviembre de 2026** (total *
 ---
 
 ## Licencia
-[Definir según la cátedra: Uso académico — FI-UNLZ / MIT]
+
 
 ---
 
