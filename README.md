@@ -1,6 +1,6 @@
 ![Logo Institucional](https://github.com/JonatanBogadoUNLZ/PPS-Jonatan-Bogado/blob/9952aac097aca83a1aadfc26679fc7ec57369d82/LOGO%20AZUL%20HORIZONTAL%20-%20fondo%20transparente.png)
 
-# Mesa Rotativa Neumática Automatizada
+# Mesa Rotativa Neumática 
 
 **Tipo:** PPS (Prácticas Profesionalizantes Supervisadas)  
 **Año:** 2026 — **Cuatrimestre:** 1C  
