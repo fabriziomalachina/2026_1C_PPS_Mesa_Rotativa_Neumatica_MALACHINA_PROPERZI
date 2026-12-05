@@ -236,15 +236,3 @@ Cronograma de actividades realizadas entre **mayo y noviembre de 2026** (total *
 - **MALACHINA, Fabrizio** 
 - **PROPERZI, Martín** 
 
----
-
-## Licencia
-
-
----
-
-## About (descripción corta del repositorio)
-
-Texto sugerido para el campo **About** de GitHub:
-
-**PPS — Mesa Rotativa Neumática Automatizada — FI-UNLZ — 2026 1C — Malachina, Properzi**
