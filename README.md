@@ -193,7 +193,7 @@ La lógica de control se resolvió con el **método paso a paso** (4 etapas `M1`
 
 ## Planificación / Diagrama de Gantt
 
-Cronograma de actividades realizadas entre **mayo y noviembre de 2026** (total **428 horas-hombre**: 76 hs Malachina, 76 hs Properzi y 276 hs en conjunto — **214 hs efectivas por integrante**, sin superar 12 hs semanales c/u):
+Cronograma de actividades realizadas entre **mayo y noviembre de 2026** (total **400 horas-hombre**: 70 hs Malachina, 70 hs Properzi y 260 hs en conjunto — **200 hs efectivas por integrante**, sin superar 12 hs semanales c/u):
 
 ![Diagrama de Gantt PPS Mesa Rotativa](Informes%20%28GANTT%2C%20INFORME%20PDF%2C%20CRONOGRAMAS%2C%20MANUALES%29/Diagrama_Gantt_PPS_Mesa_Rotativa.png)
 
