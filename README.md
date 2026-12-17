@@ -88,7 +88,7 @@ Este proyecto **Mesa Rotativa Neumática Automatizada** (**PPS**, **2026 1C**) r
 - **Próximos pasos:** [Completar si hay mejoras pendientes, ej. agregar reguladores de caudal o informe PDF final].
 
 ### Demo rápida
-- **Video de funcionamiento:** [Ver video en Multimedia](Multimedia%20%28Im%C3%A1genes%20y%20videos%29/video%20de%20funcionamiento.mp4)
+- **Video de funcionamiento:** [Ver Video Sistema Completo](Multimedia%20%28Im%C3%A1genes%20y%20videos%29/Video%20Sistema%20Completo.mp4)
 - **Instrucciones express:**
   1. Alimentar con 24 V DC y aire comprimido regulado a [presión de trabajo, ej. 4–6 bar].
   2. Verificar que la mesa esté en reposo (`SA-` y `SB-` activos) y presionar `MARCHA` (`I1`) para encender la cinta (`Q3`).
@@ -219,7 +219,7 @@ Cronograma de actividades realizadas entre **mayo y noviembre de 2026** (total *
 ![Vista superior del mecanismo neumático](Multimedia%20%28Im%C3%A1genes%20y%20videos%29/3.jpeg)
 
 ### Video de funcionamiento
-- [Descargar / ver `video de funcionamiento.mp4`](Multimedia%20%28Im%C3%A1genes%20y%20videos%29/video%20de%20funcionamiento.mp4)
+- [Descargar / ver `Video Sistema Completo.mp4`](Multimedia%20%28Im%C3%A1genes%20y%20videos%29/Video%20Sistema%20Completo.mp4)
 
 ---
 
